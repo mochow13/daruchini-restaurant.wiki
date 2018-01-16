@@ -1,4 +1,4 @@
-# First I Drink the Coffee Then I Do The Things !
+# First I Drink the Coffee then I Do the Things!
 
 
 
